@@ -1,0 +1,24 @@
+{
+    "summary": {
+        "total_records": 10,
+        "mean_score": 76.4,
+        "min_score": 45.0,
+        "max_score": 95.0,
+        "count_per_branch": {
+            "Data Science": 3,
+            "CSE": 3,
+            "AI/ML": 2,
+            "Cyber Security": 2
+        }
+    },
+    "threshold": 70,
+    "filtered_records": [
+        {"ID": "101", "Name": "Rambha Mehta", "Branch": "Data Science", "Score": 88.0, "Status": "Pass"},
+        {"ID": "102", "Name": "Riya Sharma", "Branch": "CSE", "Score": 92.0, "Status": "Pass"},
+        {"ID": "103", "Name": "Aman Verma", "Branch": "Data Science", "Score": 74.0, "Status": "Pass"},
+        {"ID": "104", "Name": "Priya Patel", "Branch": "AI/ML", "Score": 95.0, "Status": "Pass"},
+        {"ID": "106", "Name": "Sneha Joshi", "Branch": "Cyber Security", "Score": 81.0, "Status": "Pass"},
+        {"ID": "108", "Name": "Neha Yadav", "Branch": "Data Science", "Score": 90.0, "Status": "Pass"},
+        {"ID": "110", "Name": "Pooja Mehta", "Branch": "CSE", "Score": 79.0, "Status": "Pass"}
+    ]
+}
