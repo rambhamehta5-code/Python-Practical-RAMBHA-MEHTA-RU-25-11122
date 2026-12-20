@@ -1,0 +1,16 @@
+=== SERVER LOG ANALYSIS REPORT ===
+Total Lines: 20
+Total Words: 132
+Total Characters: 1179
+
+Severity Breakdown:
+  INFO    : 12
+  WARNING : 5
+  ERROR   : 3
+
+Top 5 Most Frequent Words:
+  successfully: 6
+  user: 3
+  database: 2
+  payment: 2
+  gateway: 2
