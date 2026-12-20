@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<StudentsReport threshold="70">
+  <Student id="101"><Name>Rambha Mehta</Name><Branch>Data Science</Branch><Score>88.0</Score><Status>Pass</Status></Student>
+  <Student id="102"><Name>Riya Sharma</Name><Branch>CSE</Branch><Score>92.0</Score><Status>Pass</Status></Student>
+  <Student id="103"><Name>Aman Verma</Name><Branch>Data Science</Branch><Score>74.0</Score><Status>Pass</Status></Student>
+  <Student id="104"><Name>Priya Patel</Name><Branch>AI/ML</Branch><Score>95.0</Score><Status>Pass</Status></Student>
+  <Student id="106"><Name>Sneha Joshi</Name><Branch>Cyber Security</Branch><Score>81.0</Score><Status>Pass</Status></Student>
+  <Student id="108"><Name>Neha Yadav</Name><Branch>Data Science</Branch><Score>90.0</Score><Status>Pass</Status></Student>
+  <Student id="110"><Name>Pooja Mehta</Name><Branch>CSE</Branch><Score>79.0</Score><Status>Pass</Status></Student>
+</StudentsReport>
